@@ -42,3 +42,9 @@ Product photos load from Unsplash and Google Fonts load from Google Fonts, so th
 ## Recommended next stage
 
 Connect a secure backend and database, then implement authentication and role permissions, verified user onboarding, real listings/orders, server-side inventory, chat, transport dispatch, payment/escrow integrations and admin audit logs. Perform accessibility, device, security and field testing with actual farmers before public use.
+
+## Phase 1 visual + interaction update
+
+This update adds a brighter agricultural colour palette, softer cards and shadows, responsive touch-friendly category chips, hover/press feedback, smooth page motion and reduced-motion support. Saved crops now persist in LocalStorage and can be filtered from the marketplace. Farmer listing creation now includes a crop category and validates positive price/quantity. Order creation checks the requested quantity against the available demo stock. The message preview supports a local-only demo conversation.
+
+These improvements are still frontend-only. Saved crops, listings, orders and demo messages are stored in the current browser only; they are not shared with other users or synced to a server.
